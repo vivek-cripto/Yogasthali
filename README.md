@@ -266,12 +266,6 @@ The objective of Yogasthali is to demonstrate how computer vision and
 machine learning can be integrated into a practical application to make
 yoga training more interactive, accessible, and technology-driven.
 
-## 📜 License
-
-This project was developed for educational and academic purposes. Add a
-formal license file if you intend to distribute the project under a
-specific open-source license.
-
 ------------------------------------------------------------------------
 
 ```{=html}
